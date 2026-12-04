@@ -22,13 +22,14 @@ body:
         - 整机固件
         - 动作模型
         - 音视频交互
+        - 经验分享
     validations:
       required: true
   - type: input
     id: project-url
     attributes:
       label: 作品链接
-      description: 直接粘贴 MakerWorld、GitHub 或其他平台的作品页面链接。
+      description: 粘贴作品页面链接。资料直接附在投稿中时，可填本仓库链接，收录时会改为该投稿链接。
       placeholder: https://makerworld.com/...
     validations:
       required: true

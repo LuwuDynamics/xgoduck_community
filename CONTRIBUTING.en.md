@@ -6,7 +6,9 @@ Use **English or Chinese**. We publish the content in the language you submit an
 
 Open the [project submission form](https://github.com/LuwuDynamics/xgoduck_community/issues/new?template=share-project-en.yml). Include a name, category, original project URL, short description, images and an optional video link. MakerWorld and other external platforms are welcome; you do not need a separate code repository or local build tools.
 
-Categories: Structure, Firmware, Motion models, Audio & video.
+Categories: Structure, Firmware, Motion models, Audio & video, Tips & Guides.
+
+Choose Tips & Guides for build notes, troubleshooting tips, guides and checklists. If you attach the files directly to the submission, use the community repository URL. A maintainer will link to the submission when publishing it.
 
 ## Duck showcase
 

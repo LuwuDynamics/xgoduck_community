@@ -9,6 +9,7 @@ export const CATEGORIES = [
   { id: 'firmware', label: '整机固件', en: 'Firmware' },
   { id: 'motion-model', label: '动作模型', en: 'Motion models' },
   { id: 'av-interaction', label: '音视频交互', en: 'Audio & video' },
+  { id: 'tips-and-guides', label: '经验分享', en: 'Tips & Guides' },
   { id: 'duck-life', label: '晒晒小鸭', en: 'Duck showcase' }
 ];
 
@@ -54,7 +55,7 @@ export function parseProject(source, slug) {
   if (fields['项目名称'].length > 70 || fields['项目名称'].includes('\n')) throw new Error('项目名称请保持在一行、70 字以内');
   if (fields['项目说明'].length < 5 || fields['项目说明'].length > 12000) throw new Error('项目说明请填写 5–12000 字');
   const category = CATEGORIES.find(item => item.label === fields['所属板块'] || item.id === fields['所属板块'] || item.en.toLowerCase() === fields['所属板块'].toLowerCase());
-  if (!category) throw new Error('所属板块请选择：结构、整机固件、动作模型、音视频交互、晒晒小鸭');
+  if (!category) throw new Error(`所属板块请选择：${CATEGORIES.map(item => item.label).join('、')}`);
   const repository = linksIn(fields['作品链接'] ?? '')[0];
   if (!repository && (category.id !== 'duck-life' || fields['作品链接'])) throw new Error('请填写「作品链接」：MakerWorld、GitHub 或其他作品页面的 HTTPS 链接');
   const images = linksIn(fields['图片'] ?? '');

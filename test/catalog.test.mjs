@@ -24,7 +24,7 @@ test('a MakerWorld introduction needs no code repository, author profile or buil
   assert.equal(p.image, 'https://github.com/user-attachments/assets/cover');
   assert.equal(p.author, undefined);
   assert.equal(p.video, undefined);
-  for (const [label, id] of [['结构','structure'],['整机固件','firmware'],['动作模型','motion-model'],['音视频交互','av-interaction']]) {
+  for (const [label, id] of [['结构','structure'],['整机固件','firmware'],['动作模型','motion-model'],['音视频交互','av-interaction'],['经验分享','tips-and-guides']]) {
     assert.equal(parseProject(submission({所属板块: label}), '项目').category, id);
   }
 });
@@ -44,7 +44,7 @@ test('English submissions and category names keep the authors original content',
   assert.equal(project.description,'A printable wheel build. 保留原文，不代译。');
   assert.equal(project.author.name,'Maker Name');
   assert.equal(project.category,'structure');
-  for (const [label,id] of [['Firmware','firmware'],['Motion models','motion-model'],['Audio & video','av-interaction']]) {
+  for (const [label,id] of [['Firmware','firmware'],['Motion models','motion-model'],['Audio & video','av-interaction'],['Tips & Guides','tips-and-guides']]) {
     assert.equal(parseProject(source.replace('Structure',label),'build').category,id);
   }
   const share = parseProject('### Share title\nMy duck\n### Category\nDuck showcase\n### Description\nMy duck enjoying the day.\n### Images\n### Video URL\nhttps://www.bilibili.com/video/BV1BBad6iELy','my-duck');
@@ -73,7 +73,7 @@ test('English UI and language links preserve project text and use the English fo
   assert.match(form,/project-template-en.md/);
 });
 
-test('duck shares accept photos or video and appear beside the four project categories', async () => {
+test('duck shares accept photos or video and appear beside the other categories', async () => {
   const config = await loadConfig();
   const photo = parseProject(submission({项目名称:'小鸭出门',所属板块:'晒晒小鸭',作品链接:''}).replace('### 项目名称','### 分享标题').replace('### 项目说明','### 分享说明'), '小鸭出门');
   assert.equal(photo.category, 'duck-life');

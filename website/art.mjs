@@ -42,7 +42,7 @@ export function duckArt() {
 }
 
 export function projectArt(category) {
-  if (category === 'structure') return duckArt();
+  if (category === 'structure' || category === 'tips-and-guides') return duckArt();
   const art = {
     firmware: '<path d="m260 77 106 61v94l-106 61-106-61v-94l106-61Z" stroke="#989c88" stroke-dasharray="4 6"/><path d="m260 113 72 42v52l-72 42-72-42v-52l72-42Z" fill="#ede6c9" stroke="currentColor" stroke-width="2"/><path d="m188 155 72 42 72-42M260 197v52" stroke="currentColor" stroke-width="2"/><path d="m260 134 36 21-36 21-36-21 36-21Z" fill="#70693c"/><g stroke="currentColor" stroke-width="2"><path d="m207 170-25 14m44-3-25 14m44-3-25 14m64 11 25 14m-6-25 25 14m-6-25 25 14"/></g><text x="260" y="311" text-anchor="middle">0x01  /  BUILD. FLASH. REPEAT.</text>',
     'motion-model': '<g stroke="#a0a88d" stroke-width="1.3"><path d="m132 110 126-20 120 35M132 110l30 132 96-152 23 126 97-91-23 127-74-36-119 26m0 0 193 10M132 110l149 106"/></g><g fill="#f7f8ef" stroke="#788060" stroke-width="2"><circle cx="132" cy="110" r="14"/><circle cx="258" cy="90" r="10"/><circle cx="378" cy="125" r="12"/><circle cx="162" cy="242" r="10"/><circle cx="355" cy="252" r="14"/></g><circle cx="281" cy="216" r="34" fill="#7f8c50"/><path d="m265 217 12 12 21-26" stroke="white" stroke-width="3"/><text x="260" y="311" text-anchor="middle">OBSERVE → LEARN → WALK</text>',

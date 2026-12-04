@@ -1,6 +1,6 @@
 # XGO-Duck Community
 
-结构 · 整机固件 · 动作模型 · 音视频交互 · 晒晒小鸭
+结构 · 整机固件 · 动作模型 · 音视频交互 · 经验分享 · 晒晒小鸭
 
 [社区作品](https://luwudynamics.github.io/xgoduck_community/) · [填表投稿](https://github.com/LuwuDynamics/xgoduck_community/issues/new?template=share-project.yml) · [社区讨论](https://github.com/LuwuDynamics/xgoduck_community/discussions)
 
@@ -28,6 +28,7 @@ MakerWorld 作者不需要另外建立代码仓库，也不需要安装任何软
 | 整机固件 | 整机运行与控制固件 |
 | 动作模型 | 运动策略、训练与模型 |
 | 音视频交互 | 视觉、语音、音频与视频交互 |
+| [经验分享](https://luwudynamics.github.io/xgoduck_community/?category=tips-and-guides#explore) | 装配笔记、调试经验、教程和检查清单 |
 | 晒晒小鸭 | 小鸭照片、日常与视频 |
 
 ## 晒晒小鸭

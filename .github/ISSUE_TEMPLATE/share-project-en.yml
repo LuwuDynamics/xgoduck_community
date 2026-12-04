@@ -20,13 +20,14 @@ body:
         - Firmware
         - Motion models
         - Audio & video
+        - Tips & Guides
     validations:
       required: true
   - type: input
     id: project-url
     attributes:
       label: Project URL
-      description: Link to your project on MakerWorld, GitHub or another platform.
+      description: Link to your project. If your files are attached to this submission, use the community repository URL and a maintainer will link to the issue.
     validations:
       required: true
   - type: textarea

@@ -15,6 +15,8 @@
 
 MakerWorld、GitHub 等平台都可以。无需创建自己的代码仓库、下载社区仓库或安装软件。维护者会在投稿中沟通并审核收录。
 
+装配笔记、调试经验、教程和检查清单可选「经验分享」。资料直接附在投稿中时，作品链接可先填本仓库，收录时会改为投稿链接。
+
 ## 晒晒小鸭
 
 想分享自己的小鸭照片、日常或视频，打开[小鸭分享表单](https://github.com/LuwuDynamics/xgoduck_community/issues/new?template=share-duck.yml)。填分享标题与说明，直接拖入图片上传，或粘贴视频链接。图片与视频至少提供一项，昵称可选，不需要作品链接或代码仓库。
@@ -32,7 +34,7 @@ MakerWorld、GitHub 等平台都可以。无需创建自己的代码仓库、下
 如果已经熟悉 GitHub，也可以直接提交一份介绍：
 
 1. 在网页[新建项目介绍](https://github.com/LuwuDynamics/xgoduck_community/new/main/projects)，文件名可用 `我的轮足.md`。
-2. 复制[投稿模板](.github/pull_request_template.md)，填好说明、图片和链接。板块选择「结构」「整机固件」「动作模型」或「音视频交互」。
+2. 复制[投稿模板](.github/pull_request_template.md)，填好说明、图片和链接。板块可选「结构」「整机固件」「动作模型」「音视频交互」「经验分享」。
 3. 按 GitHub 提示提交 Pull Request，合并后网站自动更新。
 
 GitHub 可能提示创建社区仓库的副本，用来提交 PR；原作品仍可以只发布在 MakerWorld。全程可以在网页完成。
